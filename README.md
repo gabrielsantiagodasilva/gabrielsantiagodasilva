@@ -1,16 +1,14 @@
-## Hi there 👋
+# Gabriel Santiago
 
-<!--
-**GabrielCybersix02/GabrielCybersix02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou técnico em Redes de Computadores. Meu foco é suporte de TI, infraestrutura e administração de redes.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ToposLab](https://toposlab.onrender.com/)** — desenvolvo um laboratório no navegador para montar topologias, configurar equipamentos e testar conectividade.
+- **Laboratório Windows Server** — montei um domínio com Active Directory em máquinas virtuais e validei o logon de contas de teste em uma estação cliente.
+
+## Ferramentas e tecnologias
+
+Windows Server, Active Directory, Linux, virtualização, Cisco Packet Tracer, React e TypeScript.
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-santiago-b5260531b/)
